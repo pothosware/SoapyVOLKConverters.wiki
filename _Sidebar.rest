@@ -36,6 +36,7 @@ Community
 * `Pothos users' group`_
 * `Twitter @pothosware`_
 * `IRC chat #pothos`_
+* `Slack workspace`_
 * `Contract services`_
 * `Developer blog`_
 * `Contributing`_
@@ -44,7 +45,8 @@ Community
 .. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
 .. _`Twitter @pothosware`: https://twitter.com/pothosware
-.. _`IRC chat #pothos`: https://kiwiirc.com/client/irc.freenode.net/#pothos
+.. _`IRC chat #pothos`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-irc-channel
+.. _`Slack workspace`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-slack-workspace
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
@@ -73,6 +75,7 @@ Modules
 * `Example support`_
 * `Remote access`_
 * `Multi device`_
+* `Device sharing`_
 * `SIMD converters`_
 * `Audio devices`_
 * `Osmo support`_
@@ -83,6 +86,7 @@ Modules
 * `Hack RF support`_
 * `RTL-SDR support`_
 * `SDR Play support`_
+* `Radioberry support`_
 * `Red Pitaya support`_
 * `Lime Suite support`_
 * `Airspy support`_
@@ -93,10 +97,12 @@ Modules
 * `IC-R8600 Receiver`_
 * `Epiq Sidekiq`_
 * `NetSDR support`_
+* `XTRX support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
 .. _`Multi device`: https://github.com/pothosware/SoapyMultiSDR/wiki
+.. _`Device sharing`: https://github.com/petrinm/SoapyShared
 .. _`SIMD converters`: https://github.com/pothosware/SoapyVOLKConverters/wiki
 .. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 .. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
@@ -105,8 +111,9 @@ Modules
 .. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
 .. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`Radioberry support`: https://github.com/pothosware/SoapySDR/wiki/Soapy-SDR-plugin-for-Radioberry
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
-.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay3/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`Airspy support`: https://github.com/pothosware/SoapyAirspy/wiki
@@ -117,6 +124,7 @@ Modules
 .. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
 .. _`Epiq Sidekiq`: https://github.com/pothosware/SoapySidekiq
 .. _`NetSDR support`: https://github.com/pothosware/SoapyNetSDR/wiki
+.. _`XTRX support`: https://github.com/xtrx-sdr/libxtrx
 
 --------------------------------------------
 Platforms
@@ -141,6 +149,8 @@ Platforms
 * `SigDigger`_
 * `Suscan`_
 * `SdrGlut`_
+* `QRadioLink`_
+* `OpenWebRX`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -161,3 +171,5 @@ Platforms
 .. _`SigDigger`: https://github.com/BatchDrake/SigDigger
 .. _`Suscan`: https://github.com/BatchDrake/Suscan
 .. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
+.. _`QRadioLink`: https://github.com/qradiolink/qradiolink
+.. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
